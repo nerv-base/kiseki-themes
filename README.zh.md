@@ -34,6 +34,7 @@ kiseki theme update --all
 ## 已收录主题
 
 <!-- BEGIN THEMES -->
+- [**离恨烟** (`@dick704/lihenyan`)](https://github.com/dick704/kiseki-theme-lihenyan/tree/HEAD/theme) (dick704/kiseki-theme-lihenyan) — 离恨烟 · 水墨电影感终端主题：原画壁纸、冷灰青界面、黛蓝光标、暖金强调色与克制的实时墨雾 Shader。
 - [`@iris-change/haavk-babel`](https://github.com/Iris-change/haavk-babel/tree/HEAD/haavk-babel) (Iris-change/haavk-babel) — 冰青与洋红勾勒暗夜巴别塔，露娜侦察箭划过全息塔顶。
 - [`@iris-change/haavk-relink-light`](https://github.com/Iris-change/haavk-babel/tree/HEAD/haavk-relink-light) (Iris-change/haavk-babel) — 钛白底色搭配钴蓝建筑蓝图，露娜侦察箭掠过实验室视野。
 - [**奶娃 · 深海** (`@iris-change/neva-abyss`)](https://github.com/Iris-change/neva-themes/tree/HEAD/neva-abyss) (Iris-change/neva-themes) — 潜艇探照灯扫过深海奶娃的脸，冰蓝色命令行映着漂浮的海雪。

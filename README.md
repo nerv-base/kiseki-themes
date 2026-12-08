@@ -34,6 +34,7 @@ Or press `Tab` inside `kiseki` (interactive TUI) to browse and install live.
 ## Listed Themes
 
 <!-- BEGIN THEMES -->
+- [**Li Hen Yan** (`@dick704/lihenyan`)](https://github.com/dick704/kiseki-theme-lihenyan/tree/HEAD/theme) (dick704/kiseki-theme-lihenyan) — Li Hen Yan — ink-wash terminal theme with a cinematic key visual, cool grey-green chrome, a dai-blue cursor and a restrained live ink-mist shader.
 - [`@iris-change/haavk-babel`](https://github.com/Iris-change/haavk-babel/tree/HEAD/haavk-babel) (Iris-change/haavk-babel) — A cyan and magenta holographic tower on an OLED-dark palette, with an animated Luna recon arrow.
 - [`@iris-change/haavk-relink-light`](https://github.com/Iris-change/haavk-babel/tree/HEAD/haavk-relink-light) (Iris-change/haavk-babel) — A titanium-white cleanroom palette with cobalt architectural blueprints and a moving Luna recon arrow.
 - [**Neva · Into the Deep** (`@iris-change/neva-abyss`)](https://github.com/Iris-change/neva-themes/tree/HEAD/neva-abyss) (Iris-change/neva-themes) — A submarine beam grazes Neva’s face in the deep, with an ice-blue prompt and drifting marine snow.
