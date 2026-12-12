@@ -46,6 +46,7 @@ Or press `Tab` inside `kiseki` (interactive TUI) to browse and install live.
 - [**Frieren Blue-Moon** (`@zzstar101/frieren-bluemoon`)](https://github.com/zzstar101/kiseki-theme-frieren-bluemoon/tree/HEAD/theme) (zzstar101/kiseki-theme-frieren-bluemoon) — Frieren — clear daylight sky, drifting Blue-Moon Weed petals, ruby earring glint & crisp light UI.
 - [**Makise Kurisu · Dusk** (`@zzstar101/makise-kurisu`)](https://github.com/zzstar101/kiseki-theme-makise-kurisu/tree/HEAD/theme) (zzstar101/kiseki-theme-makise-kurisu) — Makise Kurisu — Akihabara dusk glow, sunlit auburn hair, slate-blue gaze, 4K bottom-right wallpaper, cross-platform 3-tier live shaders & universal Coding Agent palette.
 - [**Rei Ayanami** (`@zzstar101/rei-ayanami`)](https://github.com/zzstar101/kiseki-theme-rei-ayanami/tree/HEAD/theme) (zzstar101/kiseki-theme-rei-ayanami) — Rei Ayanami — porcelain cobalt line-art light theme, 4K AI-upscaled top-right wallpaper, live ink-confetti shaders & EVA Mincho (Universal).
+- [**Seiya Noel** (`@zzstar101/seiya-noel`)](https://github.com/zzstar101/kiseki-theme-seiya-noel/tree/HEAD/theme) (zzstar101/kiseki-theme-seiya-noel) — Holy Night Noel — Aurora snowy alpine village, golden star lantern, emerald aurora & 3-tier snowfall shader universal theme.
 - [**Yanami Anna** (`@zzstar101/yanami-anna`)](https://github.com/zzstar101/kiseki-theme-yanami-anna/tree/HEAD/theme) (zzstar101/kiseki-theme-yanami-anna) — Yanami Anna — deep cerulean summer, rising soda bubbles & 4K losing-heroine charm (Pi tuned).
 <!-- END THEMES -->
 

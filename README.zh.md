@@ -46,6 +46,7 @@ kiseki theme update --all
 - [**芙莉莲 · 苍月草** (`@zzstar101/frieren-bluemoon`)](https://github.com/zzstar101/kiseki-theme-frieren-bluemoon/tree/HEAD/theme) (zzstar101/kiseki-theme-frieren-bluemoon) — 葬送的芙莉莲 · 晴空苍月草、飘落花瓣与红宝石流光三档 Shader 浅色双栖主题。
 - [**牧濑红莉栖 · 暮色** (`@zzstar101/makise-kurisu`)](https://github.com/zzstar101/kiseki-theme-makise-kurisu/tree/HEAD/theme) (zzstar101/kiseki-theme-makise-kurisu) — 牧濑红莉栖 暮色 · 秋叶原暮色余晖、绯栗发丝、灰蓝星瞳、4K 右下角壁纸、跨端三档动态光影 Shader 与全栈 Coding Agent 双栖主题。
 - [**绫波丽** (`@zzstar101/rei-ayanami`)](https://github.com/zzstar101/kiseki-theme-rei-ayanami/tree/HEAD/theme) (zzstar101/kiseki-theme-rei-ayanami) — 零号機 绫波丽 · 雪瓷蓝墨线稿浅色双栖主题、4K 超分右上锚定壁纸、朗基努斯之枪×满月 Logo、三档实时泼墨 Shader 与 EVA 明朝体。
+- [**圣夜初雪** (`@zzstar101/seiya-noel`)](https://github.com/zzstar101/kiseki-theme-seiya-noel/tree/HEAD/theme) (zzstar101/kiseki-theme-seiya-noel) — 圣夜初雪 · 极光雪镇、手捧星灯、翠青极光与三档飘雪流光双栖主题。
 - [**八奈见杏菜** (`@zzstar101/yanami-anna`)](https://github.com/zzstar101/kiseki-theme-yanami-anna/tree/HEAD/theme) (zzstar101/kiseki-theme-yanami-anna) — 败犬蓝夏 · 八奈见杏菜深蓝波子汽水、实时上升气泡 Shader 与 4K 吃货物语（Pi 精调）。
 <!-- END THEMES -->
 
